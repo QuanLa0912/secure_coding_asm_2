@@ -5,7 +5,7 @@ from urllib.request import urlopen
 db_config = {
     'host': 'mydatabase.com',
     'user': 'admin',
-    'password': 'secret123' # Showing password in source code.
+    'password': 'secret12' # Showing password in source code.
 }
 
 def get_user_input():

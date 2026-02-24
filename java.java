@@ -11,7 +11,7 @@ public class VulnerableApp {
 
     private static final String DB_URL = "jdbc:mysql://mydatabase.com/mydb";
     private static final String DB_USER = "admin";
-    private static final String DB_PASSWORD = "secret123"; // Showing password in source code
+    private static final String DB_PASSWORD = "secret12"; // Showing password in source code
 
     public static String getUserInput() {
         Scanner scanner = new Scanner(System.in);
