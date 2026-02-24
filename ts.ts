@@ -6,7 +6,7 @@ import * as http from 'http';
 const dbConfig = {
     host: 'mydatabase.com',
     user: 'admin',
-    password: 'secret12', //Showing password in source code
+    password: 'secret123', //Showing password in source code
     database: 'mydb'
 };
 
